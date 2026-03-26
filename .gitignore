@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.pyc
+*.pyd
+*.pyo
+.venv/
+venv/
+env/
+.Python/
+python_modules/
+.pytest_cache/
+
+# Gemini CLI
+.gemini/
+.agents/
+*.context_cache.txt
+
+# OS Generated Files
+.DS_Store
+Thumbs.db
+
+# IDE / Editors
+.vscode/
+.idea/
+*.swp
+*.bak
+*.swo
+*~
+.editorconfig
+.project
+.settings
+.buildpath
